@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "axistool"
+version = "0.1.0"
+description = "Discover Axis network cameras on a LAN (mDNS, WS-Discovery, SSDP, HTTP range scan)"
+requires-python = ">=3.9"
+dependencies = ["zeroconf>=0.38"]
+
+[project.scripts]
+axis = "axistool.cli:main"
+
+[tool.setuptools]
+packages = ["axistool"]
